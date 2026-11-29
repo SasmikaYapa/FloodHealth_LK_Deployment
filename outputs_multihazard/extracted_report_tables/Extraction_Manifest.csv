@@ -1,0 +1,30 @@
+source,page,table,keywords,output_file,status
+Annual_Health_Bulletin_2024.pdf,22,1,health expenditure,healthcare_page_22_table_1.csv,Requires table review
+Annual_Health_Bulletin_2024.pdf,28,1,hospital beds and bed utilization,healthcare_page_28_table_1.csv,Requires table review
+Annual_Health_Bulletin_2024.pdf,28,2,hospital beds and bed utilization,healthcare_page_28_table_2.csv,Requires table review
+Annual_Health_Bulletin_2024.pdf,30,1,health expenditure,healthcare_page_30_table_1.csv,Requires table review
+Annual_Health_Bulletin_2024.pdf,30,2,health expenditure,healthcare_page_30_table_2.csv,Requires table review
+Annual_Health_Bulletin_2024.pdf,247,1,utilization of medical institutions,healthcare_page_247_table_1.csv,Requires table review
+Annual_Health_Bulletin_2024.pdf,248,1,utilization of medical institutions,healthcare_page_248_table_1.csv,Requires table review
+Annual_Health_Bulletin_2024.pdf,249,1,utilization of medical institutions,healthcare_page_249_table_1.csv,Requires table review
+Annual_Health_Bulletin_2024.pdf,250,1,utilization of medical institutions,healthcare_page_250_table_1.csv,Requires table review
+Annual_Health_Bulletin_2024.pdf,260,1,health expenditure,healthcare_page_260_table_1.csv,Requires table review
+Annual_Health_Bulletin_2024.pdf,260,2,health expenditure,healthcare_page_260_table_2.csv,Requires table review
+Annual_Health_Bulletin_2024.pdf,261,1,health expenditure,healthcare_page_261_table_1.csv,Requires table review
+Cyclone_Ditwah_PDNA_Full_Report.pdf,28,1,"summary of damages, losses and recovery needs",recovery_page_28_table_1.csv,Requires table review
+Cyclone_Ditwah_PDNA_Full_Report.pdf,28,2,"summary of damages, losses and recovery needs",recovery_page_28_table_2.csv,Requires table review
+Cyclone_Ditwah_PDNA_Full_Report.pdf,28,3,"summary of damages, losses and recovery needs",recovery_page_28_table_3.csv,Requires table review
+Cyclone_Ditwah_PDNA_Full_Report.pdf,28,4,"summary of damages, losses and recovery needs",recovery_page_28_table_4.csv,Requires table review
+Cyclone_Ditwah_PDNA_Full_Report.pdf,28,5,"summary of damages, losses and recovery needs",recovery_page_28_table_5.csv,Requires table review
+Cyclone_Ditwah_PDNA_Full_Report.pdf,28,6,"summary of damages, losses and recovery needs",recovery_page_28_table_6.csv,Requires table review
+Cyclone_Ditwah_PDNA_Full_Report.pdf,54,1,"summary of damages, losses and recovery needs",recovery_page_54_table_1.csv,Requires table review
+Cyclone_Ditwah_PDNA_Full_Report.pdf,54,2,"summary of damages, losses and recovery needs",recovery_page_54_table_2.csv,Requires table review
+Cyclone_Ditwah_PDNA_Full_Report.pdf,54,3,"summary of damages, losses and recovery needs",recovery_page_54_table_3.csv,Requires table review
+Cyclone_Ditwah_PDNA_Full_Report.pdf,54,4,"summary of damages, losses and recovery needs",recovery_page_54_table_4.csv,Requires table review
+Cyclone_Ditwah_PDNA_Full_Report.pdf,54,5,"summary of damages, losses and recovery needs",recovery_page_54_table_5.csv,Requires table review
+Cyclone_Ditwah_PDNA_Full_Report.pdf,54,6,"summary of damages, losses and recovery needs",recovery_page_54_table_6.csv,Requires table review
+Cyclone_Ditwah_PDNA_Full_Report.pdf,120,1,cost of recovery needs by duration and type,recovery_page_120_table_1.csv,Requires table review
+Cyclone_Ditwah_PDNA_Full_Report.pdf,120,2,cost of recovery needs by duration and type,recovery_page_120_table_2.csv,Requires table review
+Cyclone_Ditwah_PDNA_Full_Report.pdf,144,1,cost of recovery needs by duration and type,recovery_page_144_table_1.csv,Requires table review
+Cyclone_Ditwah_PDNA_Full_Report.pdf,144,2,cost of recovery needs by duration and type,recovery_page_144_table_2.csv,Requires table review
+Cyclone_Ditwah_PDNA_Full_Report.pdf,157,1,cost of recovery needs by duration and type,recovery_page_157_table_1.csv,Requires table review

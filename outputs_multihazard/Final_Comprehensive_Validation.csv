@@ -1,0 +1,10 @@
+validation_check,status
+District count = 25,PASS
+Unique districts,PASS
+Official affected population reconciled,PASS
+Census national population reconciled,PASS
+Official population estimates positive,PASS
+Combined exposure below WorldPop population,PASS
+No negative exposure estimates,PASS
+Combined exposure is not double counted,PASS
+Combined exposure includes individual hazards,PASS

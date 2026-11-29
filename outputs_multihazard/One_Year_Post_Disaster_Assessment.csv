@@ -1,0 +1,11 @@
+assessment_stage,reference_period,indicator,value,unit,source,evidence_type
+Historical disaster,2025-12-02,Officially reported affected population,1466615.0,People,DMC,Reported historical impact
+Historical disaster,2025,Estimated mapped population exposure,337402.25704103336,People,UNESCO and WorldPop,Spatial exposure estimate
+Emergency response,2025-12-17 16:00:00,People in safety centres,66132.0,People,DMC,Last validated historical snapshot
+Healthcare baseline,2024,Total hospital beds,91159.0,Beds,Annual Health Bulletin,Historical national inventory
+Healthcare baseline,2024,Average bed occupancy,57.5,%,Annual Health Bulletin,Historical annual average
+Recovery requirements,2026,National recovery needs,1022.5,LKR billion,PDNA,Estimated requirements
+Recovery requirements,2026,Healthcare recovery needs,26.8,LKR billion,PDNA,Estimated requirements
+Recovery investment,2026-09-30,Approved reconstruction financing,110000000.0,USD,World Bank,"Approved, not confirmed expenditure"
+Present-day population,2026,Official national population estimate,21778000.0,People,DCS,Provisional mid-year estimate
+Present-day disaster conditions,2026-11-28,Reported affected population,3657.0,People,DMC,Published totals located in extracted text; separate weather-related events

@@ -1,0 +1,15 @@
+dataset,file,records,status
+historical_impacts,DMC_Historical_Disaster_Impacts.csv,100,Available
+hazard_exposure,district_hazard_exposure.csv,75,Available
+hazard_sensitivity,district_hazard_sensitivity.csv,300,Available
+integrated_impacts,Integrated_DMC_Satellite_Results.csv,25,Available
+census,Census_2024_District_Demographics.csv,25,Available
+official_population,Official_District_Population_2025_2026.csv,25,Available
+population_robustness,Population_Denominator_Robustness.csv,18,Available
+healthcare_resources,Healthcare_Resource_Assessment.csv,3,Available
+healthcare_capacity,National_Healthcare_Capacity_2018_2024.csv,7,Available
+recovery_requirements,PDNA_Recovery_Needs_2026.csv,2,Available
+recovery_programmes,Ditwah_Recovery_Programmes_2026.csv,1,Available
+current_disaster,DMC_Current_Disaster_Snapshot_2026.csv,1,Available
+progression,National_Disaster_Progression.csv,4,Available
+one_year_assessment,One_Year_Post_Disaster_Assessment.csv,10,Available

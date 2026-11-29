@@ -1,0 +1,8 @@
+dataset,file,size_mb
+adm2,lka_admin2.geojson,22.238
+adm3,lka_admin3.geojson,58.507
+roads,gis_osm_roads_free_1.shp,88.112
+population,lka_pop_2025_CN_100m_R2025A_v1.tif,18.493
+flood_raster,srilanka_flood_4326_cog.tif,12.416
+registry,Matara_Healthcare_Institutions_2026.csv,0.004
+flood_vector,Multisensors_20251126_20251202_FloodExtent_SriLanka.shp,140.66

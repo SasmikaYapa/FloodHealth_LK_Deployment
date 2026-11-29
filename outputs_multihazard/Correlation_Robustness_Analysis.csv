@@ -1,0 +1,13 @@
+scenario,comparison,method,coefficient,p_value,sample_size,significant_5pct_unadjusted
+All 25 districts,Population counts,Pearson,0.690296251782965,0.00013406665677148316,25,True
+All 25 districts,Population counts,Spearman,0.4584615384615385,0.021170480845165623,25,True
+All 25 districts,Population counts,Kendall,0.3133333333333333,0.02876822528460094,25,True
+All 25 districts,Population-normalized ratios,Pearson,0.8293972364462098,2.9812482543211355e-07,25,True
+All 25 districts,Population-normalized ratios,Spearman,0.6015384615384615,0.0014687529995628726,25,True
+All 25 districts,Population-normalized ratios,Kendall,0.43333333333333324,0.0020190084614050328,25,True
+Excluding Mannar,Population counts,Pearson,0.7157149327201064,8.420863952054861e-05,24,True
+Excluding Mannar,Population counts,Spearman,0.46347826086956523,0.022544972852183126,24,True
+Excluding Mannar,Population counts,Kendall,0.31884057971014496,0.029805605290680832,24,True
+Excluding Mannar,Population-normalized ratios,Pearson,0.6090149491162828,0.0015858717537269725,24,True
+Excluding Mannar,Population-normalized ratios,Spearman,0.5495652173913043,0.005406579828666854,24,True
+Excluding Mannar,Population-normalized ratios,Kendall,0.38405797101449274,0.008157514966138577,24,True

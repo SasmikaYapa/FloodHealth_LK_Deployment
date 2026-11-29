@@ -1,0 +1,8 @@
+type_code,institution_type,level_of_care,count,per_100k_residents
+BHA,Base Hospital Type A,Secondary,1,0.12649875513879505
+BHB,Base Hospital Type B,Secondary,1,0.12649875513879505
+DGH,District General Hospital,Tertiary,1,0.12649875513879505
+DHA,Divisional Hospital Type A,Primary,3,0.37949626541638515
+DHB,Divisional Hospital Type B,Primary,6,0.7589925308327703
+DHC,Divisional Hospital Type C,Primary,7,0.8854912859715653
+PMCU,Primary Medical Care Unit,Primary,18,2.276977592498311
